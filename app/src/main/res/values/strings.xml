@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">TalkTalk</string>
+    <string name="loading_subtitle">Connecting to talktalk.ai.studio…</string>
+    <string name="error_title">Unable to load TalkTalk</string>
+    <string name="error_offline_message">Check your internet connection and try again.</string>
+    <string name="action_retry">Try Again</string>
+    <string name="action_open_browser">Open in Browser</string>
+    <string name="cd_web_controls_toggle">Toggle quick web controls</string>
+    <string name="cd_navigate_back">Go back</string>
+    <string name="cd_navigate_forward">Go forward</string>
+    <string name="cd_reload_page">Reload page</string>
+    <string name="cd_toggle_fullscreen">Toggle immersive fullscreen</string>
+    <string name="cd_open_external">Open in external browser</string>
+    <string name="cd_exit_fullscreen">Exit fullscreen</string>
+    <string name="cd_app_logo">TalkTalk logo</string>
+</resources>

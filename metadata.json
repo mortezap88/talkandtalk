@@ -1,0 +1,6 @@
+{
+  "name": "TalkTalk",
+  "description": "Full-screen custom WebView app for TalkTalk AI Studio (https://talktalk.ai.studio/).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
